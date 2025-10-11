@@ -1,8 +1,10 @@
 table {
-  width: 90%;
+  width: 100%;
   font-size: large;
+  table-layout: fixed;
 }
 
-td {
+td, th {
   padding: 10px;
+  text-align: left;
 }
