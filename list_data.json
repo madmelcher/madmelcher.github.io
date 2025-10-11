@@ -1,22 +1,39 @@
 {
-	"movies": [
+	"KeyProjects": [
 		{
-			"Title": "Lost In Translation",
-			"Director": "Sofia Coppola",
-			"Rating": "R",
-			"Year": "2003"
+			"Project": "Customer Segmentation: Financial Behaviors and Needs",
+			"Product": "Growth and Retention",
+			"Company": "Credible",
+			"Year": "2024",
+			"Method": "Survey"
 		},
 		{
-			"Title": "Casino Royale",
-			"Director": "Martin Campbell",
-			"Rating": "PG-13",
-			"Year": "2006"
+		"Project": "Assessing Core Drivers of Churn",
+			"Product": "Personal Loans",
+			"Company": "Credible",
+			"Year": "2024",
+			"Method": "Survey"
 		},
 		{
-			"Title": "The Dark Knight",
-			"Director": "Christopher Nolan",
-			"Rating": "PG-13",
-			"Year": "2008"
+			"Project": "Understanding Lender Handoff",
+			"Product": "Student Loan Refinancing",
+			"Company": "Credible",
+			"Year": "2023",
+			"Method": "In-Depth Interviews"
+		},
+		{
+			"Project": "Planning Experience Refresh",
+			"Product": "Financial Plans",
+			"Company": "Northwestern Mutual",
+			"Year": "2021",
+			"Method": "Usability Testing"
+		},
+		{
+		"Project": "Redesigning Factfinding",
+			"Product": "Financial Plans",
+			"Company": "Northwestern Mutual",
+			"Year": "2020",
+			"Method": "Mixed Methods"
 		}
 	]
 }
